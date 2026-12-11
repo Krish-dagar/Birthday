@@ -1,0 +1,208 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, The Home Minister — Cosmic GTA V Experience</title>
+
+  <!-- Google Fonts: Bebas Neue (GTA V Cinematic), Cinzel & Playfair Display (Royal Elegance), Montserrat (Clean UI), Dancing Script (Classy Cursive Letter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@500;700&family=Dancing+Script:wght@500;600;700&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 60fps Cosmic Canvas (Warp, Stars, Fireworks, Stardust, Sky Lanterns) -->
+  <canvas id="cosmic-canvas"></canvas>
+  <div class="nebula-overlay"></div>
+
+  <!-- Bottom-Right Understated Replay Button (Fades in after Finale settles) -->
+  <button id="replay-btn" class="replay-btn" type="button">↻ Replay</button>
+
+  <!-- =========================================================
+       SCENE 0: OPENING "MOVIE INTRO" TITLE CARD (3s)
+       ========================================================= -->
+  <section id="scene-0" class="scene">
+    <div class="movie-intro-card">
+      <p class="movie-intro-kicker">A Special Tribute</p>
+      <h1 class="movie-intro-starring">Starring The Home Minister</h1>
+      <div class="movie-intro-line"></div>
+      <p class="movie-intro-directed">Directed by Your Kids and Husband</p>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SCENE 1: UNIVERSE WARP TRAVEL (4.5s)
+       ========================================================= -->
+  <section id="scene-1" class="scene">
+    <p class="warp-kicker">Entering The Universe Of...</p>
+    <h1 class="warp-title font-gta cosmic-gold-text">THE HOME MINISTER</h1>
+  </section>
+
+  <!-- =========================================================
+       SCENE 2: GTA V LOADING SCREEN MONTAGE (22s)
+       ========================================================= -->
+  <section id="scene-2" class="scene">
+    <div id="gta-stage">
+      <!-- 6 GTA V style cosmic photo cards cycle here automatically -->
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SCENE 3: COSMIC FIREWORKS & "WE ARE PROUD OF YOU" (8.5s)
+       ========================================================= -->
+  <section id="scene-3" class="scene">
+    <div class="fireworks-wrap">
+      <div class="fw-badge">✨ Celebrating Our Brightest Star ✨</div>
+      <h1 class="fw-title font-gta cosmic-gold-text">HAPPY BIRTHDAY, MUMMA</h1>
+      <p class="fw-subtitle font-royal">THE HOME MINISTER</p>
+      <div class="fw-divider"></div>
+      <p class="fw-heartfelt font-serif-italic">
+        We are so proud of everything you do. You are simply the best.
+      </p>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SCENE 4: ANIMATED "LESS SUGAR CAKE" & AUTO-BLOW (10s)
+       ========================================================= -->
+  <section id="scene-4" class="scene">
+    <div class="cake-card">
+      <h2 class="font-royal cosmic-gold-text" style="font-size: clamp(1.6rem, 4.5vw, 2.3rem);">
+        Time For Cake
+      </h2>
+      <div class="sugar-badge">Specially Crafted: Less Sugar Cake 😉</div>
+
+      <!-- Multi-Tier Glowing Cosmic Birthday Cake SVG -->
+      <div class="cake-svg-wrap">
+        <svg viewBox="0 0 320 245" width="100%" height="auto">
+          <defs>
+            <linearGradient id="tierBase" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#fff8ee" />
+              <stop offset="65%" stop-color="#f7dfc4" />
+              <stop offset="100%" stop-color="#e5be9e" />
+            </linearGradient>
+            <linearGradient id="goldGlaze" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#f5d380" />
+              <stop offset="50%" stop-color="#ff7b6b" />
+              <stop offset="100%" stop-color="#ff3d8b" />
+            </linearGradient>
+            <linearGradient id="topGlaze" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#38f2e6" />
+              <stop offset="50%" stop-color="#ff3d8b" />
+              <stop offset="100%" stop-color="#f5d380" />
+            </linearGradient>
+          </defs>
+
+          <!-- Cake Stand -->
+          <ellipse cx="160" cy="226" rx="126" ry="12" fill="#120b2e" stroke="#f5d380" stroke-width="1.5" />
+          <ellipse cx="160" cy="222" rx="112" ry="7" fill="#f5d380" opacity="0.85" />
+
+          <!-- Bottom Tier -->
+          <rect x="60" y="150" width="200" height="70" rx="10" fill="url(#tierBase)" stroke="#f5d380" stroke-width="1.4" />
+          <path d="M60 163 Q78 179 96 163 Q114 179 132 163 Q150 179 168 163 Q186 179 204 163 Q222 179 240 163 Q250 171 260 163 L260 150 L60 150 Z" fill="url(#goldGlaze)" />
+          <circle cx="92" cy="196" r="4" fill="#ff3d8b" />
+          <circle cx="126" cy="200" r="4" fill="#38f2e6" />
+          <circle cx="160" cy="195" r="4.5" fill="#f5d380" />
+          <circle cx="194" cy="200" r="4" fill="#38f2e6" />
+          <circle cx="228" cy="196" r="4" fill="#ff3d8b" />
+
+          <!-- Top Tier -->
+          <rect x="94" y="92" width="132" height="58" rx="9" fill="url(#tierBase)" stroke="#f5d380" stroke-width="1.4" />
+          <path d="M94 103 Q110 116 126 103 Q142 116 158 103 Q174 116 190 103 Q206 116 226 103 L226 92 L94 92 Z" fill="url(#topGlaze)" opacity="0.92" />
+
+          <!-- 5 Glowing Candles -->
+          <g id="cake-candles">
+            <!-- Candle 1 -->
+            <rect x="112" y="54" width="7" height="38" rx="3" fill="#ff3d8b" />
+            <g class="candle-flame">
+              <path class="flame" d="M115.5 30 C121 39, 122 46, 115.5 51 C109 46, 110 39, 115.5 30 Z" fill="#f5d380" />
+              <path class="flame" d="M115.5 38 C118 42, 119 46, 115.5 50 C112 46, 113 42, 115.5 38 Z" fill="#fff9f0" />
+            </g>
+            <circle class="smoke-wisp" cx="115.5" cy="43" r="5" fill="#fff9f0" />
+
+            <!-- Candle 2 -->
+            <rect x="134" y="48" width="7" height="44" rx="3" fill="#38f2e6" />
+            <g class="candle-flame">
+              <path class="flame" d="M137.5 24 C143 33, 144 40, 137.5 45 C131 40, 132 33, 137.5 24 Z" fill="#f5d380" />
+              <path class="flame" d="M137.5 32 C140 36, 141 40, 137.5 44 C134 40, 135 36, 137.5 32 Z" fill="#fff9f0" />
+            </g>
+            <circle class="smoke-wisp" cx="137.5" cy="37" r="5" fill="#fff9f0" />
+
+            <!-- Candle 3 -->
+            <rect x="156.5" y="42" width="7" height="50" rx="3" fill="#f5d380" />
+            <g class="candle-flame">
+              <path class="flame" d="M160 18 C165.5 27, 166.5 34, 160 39 C153.5 34, 154.5 27, 160 18 Z" fill="#ff7b6b" />
+              <path class="flame" d="M160 26 C162.5 30, 163.5 34, 160 38 C156.5 34, 157.5 30, 160 26 Z" fill="#fff9f0" />
+            </g>
+            <circle class="smoke-wisp" cx="160" cy="31" r="5" fill="#fff9f0" />
+
+            <!-- Candle 4 -->
+            <rect x="179" y="48" width="7" height="44" rx="3" fill="#38f2e6" />
+            <g class="candle-flame">
+              <path class="flame" d="M182.5 24 C188 33, 189 40, 182.5 45 C176 40, 177 33, 182.5 24 Z" fill="#f5d380" />
+              <path class="flame" d="M182.5 32 C185 36, 186 40, 182.5 44 C179 40, 180 36, 182.5 32 Z" fill="#fff9f0" />
+            </g>
+            <circle class="smoke-wisp" cx="182.5" cy="37" r="5" fill="#fff9f0" />
+
+            <!-- Candle 5 -->
+            <rect x="201" y="54" width="7" height="38" rx="3" fill="#ff3d8b" />
+            <g class="candle-flame">
+              <path class="flame" d="M204.5 30 C210 39, 211 46, 204.5 51 C198 46, 199 39, 204.5 30 Z" fill="#f5d380" />
+              <path class="flame" d="M204.5 38 C207 42, 208 46, 204.5 50 C201 46, 202 42, 204.5 38 Z" fill="#fff9f0" />
+            </g>
+            <circle class="smoke-wisp" cx="204.5" cy="43" r="5" fill="#fff9f0" />
+          </g>
+        </svg>
+      </div>
+
+      <p id="cake-status" class="font-serif-italic">Make a wish...</p>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SCENE 5: SLOW EMOTIONAL MEMORY SHOWCASE (18s)
+       ========================================================= -->
+  <section id="scene-5" class="scene">
+    <div class="memory-wrap">
+      <div class="memory-frame">
+        <div id="memory-inner" class="memory-inner">
+          <!-- Slow dreamy Ken Burns showcase injected here -->
+        </div>
+      </div>
+      <p id="memory-tribute" class="memory-tribute font-serif-italic"></p>
+      <p id="memory-tag" class="memory-tag"></p>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SCENE 6: GLOWING SKY LANTERNS FINALE (PERSISTENT)
+       ========================================================= -->
+  <section id="scene-6" class="scene">
+    <div class="finale-card">
+      <p class="finale-kicker">Forever &amp; Always</p>
+      <h1 class="finale-title font-royal cosmic-gold-text">Happy Birthday, Mumma</h1>
+      <p class="finale-msg font-serif-italic">
+        Here's to your brightest year yet, Home Minister.<br />
+        We love you endlessly.
+      </p>
+      <div id="credits-letter" class="credits-letter-wrap">
+        <div class="credits-letter-track">
+          <p>
+            Happy, Happy Birthday, Mumma, from all 3 of us!<br /><br />
+            You are the true Home Minister of our home, and honestly, you are the very best we could ever ask for. Everything in our lives feels so much easier, warmer, and brighter just because of you.<br /><br />
+            You are simply the best, Ma — and you will always get everything you ever need or dream of, because you have 3 people right here whose lives you've made better every single day, and who will always stand with you and for you.<br /><br />
+            Thank you for being our strength, our comfort, and our biggest blessing. We love you endlessly. Happy Birthday once again, Mumma!
+          </p>
+          <span class="letter-sign">— Forever Yours, Your Kids &amp; Husband ♥</span>
+        </div>
+      </div>
+      <p class="tap-hint">Tap anywhere to release a sky lantern ✨</p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
